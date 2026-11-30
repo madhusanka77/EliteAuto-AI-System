@@ -1,3 +1,4 @@
+
 package com.vehicleseller.backend.controller;
 
 import com.vehicleseller.backend.model.User;
@@ -9,7 +10,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/users")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://elite-auto-ai-system-six.vercel.app"
+})
 public class UserController {
 
     @Autowired
@@ -37,10 +41,15 @@ public class UserController {
 
     @PostMapping("/login")
     public User login(@RequestBody User loginData) {
-        User user = userService.loginUser(loginData.getEmail(), loginData.getPassword());
+        User user = userService.loginUser(
+            loginData.getEmail(),
+            loginData.getPassword()
+        );
+
         if (user == null) {
             throw new RuntimeException("Invalid Email or Password!");
         }
+
         return user;
     }
 }
