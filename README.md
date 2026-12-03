@@ -1,5 +1,9 @@
 # 🚗 EliteAuto: AI-Powered Dealership Management System
 
+## 🌐 Live Demo
+
+[Live Demo](https://elite-auto-ai-system-six.vercel.app/)
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
